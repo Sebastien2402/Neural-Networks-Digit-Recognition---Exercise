@@ -3,8 +3,7 @@
 ACADEMIC PROJECT
 Digit Recognition
 
-# Objective - Deep Neural Networks & Convolutional Neural Networks
+# Objective - Digit Recognition
 
-This lab focuses on the implementation and comparison of two major neural network architectures used for image classification: Deep Neural Networks (DNN) and Convolutional Neural Networks (CNN). Using the MNIST dataset of handwritten digits, the project begins with data exploration and preprocessing, including image normalization and flattening for fully connected models. A linear baseline model is first trained to evaluate initial performance before developing a deeper neural network with multiple dense layers and ReLU activations using Keras. The lab then introduces a Convolutional Neural Network capable of directly processing 2D image structures through convolution and pooling operations. The objective of this project is to understand how neural network architecture influences classification performance and why CNNs are particularly effective for computer vision tasks.
-
+This lab explores the application of deep learning techniques to image classification using the MNIST handwritten digit dataset. The project begins with data exploration and preprocessing, including image normalization and the transformation of 2D images into flattened vectors for fully connected neural networks. A linear baseline model is first evaluated to provide a performance benchmark before implementing a deep neural network (DNN) with multiple dense layers and ReLU activations using Keras. The architecture, training process, and parameter count of the network are analyzed to better understand how deep learning models learn complex patterns from image data. The lab then introduces Convolutional Neural Networks (CNNs), which preserve the spatial structure of images through convolution and pooling operations. The performance of the CNN is compared to that of the DNN, highlighting the advantages of convolutional architectures for computer vision tasks. Finally, the trained model is used to classify both test images and new unseen images, demonstrating its ability to generalize to real-world inputs.
 
